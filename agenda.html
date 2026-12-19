@@ -239,7 +239,7 @@ function renderCli(){
   <p class="hint">Seu código pra desmarcar, se precisar:</p><div class="code">${st.code}</div>
   <p class="hint" style="color:var(--green);font-weight:600">✓ A barbearia já foi avisada do seu horário</p>
   <button class="btn ghost" id="nv">Fazer outro agendamento</button><button class="btn ghost" id="cx">Desmarcar com código</button>
-  <p class="hint" style="margin-top:18px">Dica da prévia: abre a aba <b>Painel</b> lá em cima (senha ${PIN}) pra ver esse horário na agenda do ${bn}.</p></div>`;
+  <p class="hint" style="margin-top:18px">Dica da prévia: abre a aba <b>Painel</b> lá em cima pra ver esse horário na agenda do ${bn}. Painel completo: <a href="admin.html" style="color:var(--gold)">admin.html</a></p></div>`;
   $('#nv').onclick=()=>{Object.assign(st,{step:0,sv:null,bar:null,date:null,t:null});renderCli()};
   $('#cx').onclick=cancelFlow;
  }
@@ -255,7 +255,7 @@ function cancelFlow(){
 }
 
 /* --- painel --- */
-const ad={ok:false,bar:'g',date:ymd(new Date())};
+const ad={ok:true,bar:'g',date:ymd(new Date())};
 function renderAdm(){
  const c=$('#adm');
  if(!ad.ok){
